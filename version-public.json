@@ -1,10 +1,10 @@
 {
-  "versionCode": 75,
-  "versionName": "3.19.26",
-  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.19.26/roofawidget-3.19.26-v75-glass.apk",
-  "sha256": "7257e046a24c738660e96190e0335575120b709e6e2c75f46b4fb24153a928e3",
-  "sizeBytes": 25820091,
+  "versionCode": 77,
+  "versionName": "3.19.28",
+  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.19.28/roofawidget-3.19.28-v77-glass.apk",
+  "sha256": "8af37d6165b8cf1c564bbb9baff8e8d1a932e08b3e1e33576e1524e6d98a2799",
+  "sizeBytes": 25820415,
   "minSdk": 26,
   "publishedAt": "2026-12-21",
-  "notes": "روفا 2: اسم الشهر اتفصل عن الرقم، وحذف روفا 12، والزجاج السائل اتشال."
+  "notes": "أيقونة الطقس ثابتة على الحالة الحالية، وأُزيل اختيار الأيقونة وصفّ المقياس."
 }
