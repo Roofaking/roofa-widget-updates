@@ -1,10 +1,10 @@
 {
-  "versionCode": 77,
-  "versionName": "3.19.28",
-  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.19.28/roofawidget-3.19.28-v77-glass.apk",
-  "sha256": "8af37d6165b8cf1c564bbb9baff8e8d1a932e08b3e1e33576e1524e6d98a2799",
-  "sizeBytes": 25820415,
+  "versionCode": 78,
+  "versionName": "3.19.29",
+  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.19.29/roofawidget-3.19.29-v78-glass.apk",
+  "sha256": "02988e4e08040d7edd0cd560fdd5e64262c7b524f18f6e6f8dd51a62de01a05b",
+  "sizeBytes": 25820411,
   "minSdk": 26,
   "publishedAt": "2026-12-21",
-  "notes": "أيقونة الطقس ثابتة على الحالة الحالية، وأُزيل اختيار الأيقونة وصفّ المقياس."
+  "notes": "إصلاح مربّع الفجر الأسود في صف المواقيت."
 }
