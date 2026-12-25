@@ -244,6 +244,16 @@
           "title": "طبيعة 48",
           "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/48_thumb.jpg",
           "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/48.jpg"
+        },
+        {
+          "title": "طبيعة 49",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/49_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/49.jpg"
+        },
+        {
+          "title": "طبيعة 50",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/50_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/50.jpg"
         }
       ]
     },
@@ -346,6 +356,21 @@
           "title": "بحر 19",
           "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/19_thumb.jpg",
           "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/19.jpg"
+        },
+        {
+          "title": "بحر 20",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/20_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/20.jpg"
+        },
+        {
+          "title": "بحر 21",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/21_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/21.jpg"
+        },
+        {
+          "title": "بحر 22",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/22_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/22.jpg"
         }
       ]
     },
@@ -457,7 +482,13 @@
       "id": "islamic",
       "name_ar": "إسلامي",
       "name_en": "Islamic",
-      "items": []
+      "items": [
+        {
+          "title": "إسلامي 1",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/islamic/1_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/islamic/1.jpg"
+        }
+      ]
     },
     {
       "id": "anime",
@@ -513,6 +544,11 @@
           "title": "أنمي 10",
           "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/anime/10_thumb.jpg",
           "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/anime/10.jpg"
+        },
+        {
+          "title": "أنمي 11",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/anime/11_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/anime/11.jpg"
         }
       ]
     },
@@ -722,6 +758,21 @@
           "title": "تجريدي 37",
           "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/37_thumb.jpg",
           "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/37.jpg"
+        },
+        {
+          "title": "تجريدي 38",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/38_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/38.jpg"
+        },
+        {
+          "title": "تجريدي 39",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/39_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/39.jpg"
+        },
+        {
+          "title": "تجريدي 40",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/40_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/40.jpg"
         }
       ]
     }
