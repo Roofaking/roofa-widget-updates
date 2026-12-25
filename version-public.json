@@ -1,10 +1,10 @@
 {
-  "versionCode": 79,
-  "versionName": "3.19.30",
-  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.19.30/roofawidget-3.19.30-v79-glass.apk",
-  "sha256": "e0bd4cc58bdfc6d86b2d64c2a9cd2a42da9f82c1ab3134fc8c8116de1df11936",
-  "sizeBytes": 25820255,
+  "versionCode": 129,
+  "versionName": "3.19.80",
+  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.19.80/roofawidget-3.19.80-v129.apk",
+  "sha256": "19cf0ec4d76815f37718e948f3c2c650276a958a137815210a25e689f7dec651",
+  "sizeBytes": 37221314,
   "minSdk": 26,
-  "publishedAt": "2026-12-21",
-  "notes": "إصلاح انهيار شاشة تخصيص الويدجت على أندرويد 8 و9."
+  "publishedAt": "2026-12-25",
+  "notes": "واجهة Liquid Glass جديدة بالكامل مع حركة فتح احترافية، وإصلاح عدّ الثواني، وألوان ديناميكية شاملة في Roofa 4."
 }
