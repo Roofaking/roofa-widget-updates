@@ -4,297 +4,49 @@
    "id": "nature",
    "name_ar": "طبيعة",
    "name_en": "Nature",
-   "items": [
-    {
-     "title": "طبيعة 1",
-     "thumb": "https://picsum.photos/seed/roofa-nature-1/540/960",
-     "url": "https://picsum.photos/seed/roofa-nature-1/1080/1920"
-    },
-    {
-     "title": "طبيعة 2",
-     "thumb": "https://picsum.photos/seed/roofa-nature-2/540/960",
-     "url": "https://picsum.photos/seed/roofa-nature-2/1080/1920"
-    },
-    {
-     "title": "طبيعة 3",
-     "thumb": "https://picsum.photos/seed/roofa-nature-3/540/960",
-     "url": "https://picsum.photos/seed/roofa-nature-3/1080/1920"
-    },
-    {
-     "title": "طبيعة 4",
-     "thumb": "https://picsum.photos/seed/roofa-nature-4/540/960",
-     "url": "https://picsum.photos/seed/roofa-nature-4/1080/1920"
-    },
-    {
-     "title": "طبيعة 5",
-     "thumb": "https://picsum.photos/seed/roofa-nature-5/540/960",
-     "url": "https://picsum.photos/seed/roofa-nature-5/1080/1920"
-    },
-    {
-     "title": "طبيعة 6",
-     "thumb": "https://picsum.photos/seed/roofa-nature-6/540/960",
-     "url": "https://picsum.photos/seed/roofa-nature-6/1080/1920"
-    }
-   ]
+   "items": []
   },
   {
    "id": "sea",
    "name_ar": "بحر",
    "name_en": "Sea",
-   "items": [
-    {
-     "title": "بحر 1",
-     "thumb": "https://picsum.photos/seed/roofa-sea-1/540/960",
-     "url": "https://picsum.photos/seed/roofa-sea-1/1080/1920"
-    },
-    {
-     "title": "بحر 2",
-     "thumb": "https://picsum.photos/seed/roofa-sea-2/540/960",
-     "url": "https://picsum.photos/seed/roofa-sea-2/1080/1920"
-    },
-    {
-     "title": "بحر 3",
-     "thumb": "https://picsum.photos/seed/roofa-sea-3/540/960",
-     "url": "https://picsum.photos/seed/roofa-sea-3/1080/1920"
-    },
-    {
-     "title": "بحر 4",
-     "thumb": "https://picsum.photos/seed/roofa-sea-4/540/960",
-     "url": "https://picsum.photos/seed/roofa-sea-4/1080/1920"
-    },
-    {
-     "title": "بحر 5",
-     "thumb": "https://picsum.photos/seed/roofa-sea-5/540/960",
-     "url": "https://picsum.photos/seed/roofa-sea-5/1080/1920"
-    },
-    {
-     "title": "بحر 6",
-     "thumb": "https://picsum.photos/seed/roofa-sea-6/540/960",
-     "url": "https://picsum.photos/seed/roofa-sea-6/1080/1920"
-    }
-   ]
+   "items": []
   },
   {
    "id": "mountains",
    "name_ar": "جبال",
    "name_en": "Mountains",
-   "items": [
-    {
-     "title": "جبال 1",
-     "thumb": "https://picsum.photos/seed/roofa-mountains-1/540/960",
-     "url": "https://picsum.photos/seed/roofa-mountains-1/1080/1920"
-    },
-    {
-     "title": "جبال 2",
-     "thumb": "https://picsum.photos/seed/roofa-mountains-2/540/960",
-     "url": "https://picsum.photos/seed/roofa-mountains-2/1080/1920"
-    },
-    {
-     "title": "جبال 3",
-     "thumb": "https://picsum.photos/seed/roofa-mountains-3/540/960",
-     "url": "https://picsum.photos/seed/roofa-mountains-3/1080/1920"
-    },
-    {
-     "title": "جبال 4",
-     "thumb": "https://picsum.photos/seed/roofa-mountains-4/540/960",
-     "url": "https://picsum.photos/seed/roofa-mountains-4/1080/1920"
-    },
-    {
-     "title": "جبال 5",
-     "thumb": "https://picsum.photos/seed/roofa-mountains-5/540/960",
-     "url": "https://picsum.photos/seed/roofa-mountains-5/1080/1920"
-    },
-    {
-     "title": "جبال 6",
-     "thumb": "https://picsum.photos/seed/roofa-mountains-6/540/960",
-     "url": "https://picsum.photos/seed/roofa-mountains-6/1080/1920"
-    }
-   ]
+   "items": []
   },
   {
    "id": "city",
    "name_ar": "مدينة",
    "name_en": "City",
-   "items": [
-    {
-     "title": "مدينة 1",
-     "thumb": "https://picsum.photos/seed/roofa-city-1/540/960",
-     "url": "https://picsum.photos/seed/roofa-city-1/1080/1920"
-    },
-    {
-     "title": "مدينة 2",
-     "thumb": "https://picsum.photos/seed/roofa-city-2/540/960",
-     "url": "https://picsum.photos/seed/roofa-city-2/1080/1920"
-    },
-    {
-     "title": "مدينة 3",
-     "thumb": "https://picsum.photos/seed/roofa-city-3/540/960",
-     "url": "https://picsum.photos/seed/roofa-city-3/1080/1920"
-    },
-    {
-     "title": "مدينة 4",
-     "thumb": "https://picsum.photos/seed/roofa-city-4/540/960",
-     "url": "https://picsum.photos/seed/roofa-city-4/1080/1920"
-    },
-    {
-     "title": "مدينة 5",
-     "thumb": "https://picsum.photos/seed/roofa-city-5/540/960",
-     "url": "https://picsum.photos/seed/roofa-city-5/1080/1920"
-    },
-    {
-     "title": "مدينة 6",
-     "thumb": "https://picsum.photos/seed/roofa-city-6/540/960",
-     "url": "https://picsum.photos/seed/roofa-city-6/1080/1920"
-    }
-   ]
+   "items": []
   },
   {
    "id": "islamic",
    "name_ar": "إسلامي",
    "name_en": "Islamic",
-   "items": [
-    {
-     "title": "إسلامي 1",
-     "thumb": "https://picsum.photos/seed/roofa-islamic-1/540/960",
-     "url": "https://picsum.photos/seed/roofa-islamic-1/1080/1920"
-    },
-    {
-     "title": "إسلامي 2",
-     "thumb": "https://picsum.photos/seed/roofa-islamic-2/540/960",
-     "url": "https://picsum.photos/seed/roofa-islamic-2/1080/1920"
-    },
-    {
-     "title": "إسلامي 3",
-     "thumb": "https://picsum.photos/seed/roofa-islamic-3/540/960",
-     "url": "https://picsum.photos/seed/roofa-islamic-3/1080/1920"
-    },
-    {
-     "title": "إسلامي 4",
-     "thumb": "https://picsum.photos/seed/roofa-islamic-4/540/960",
-     "url": "https://picsum.photos/seed/roofa-islamic-4/1080/1920"
-    },
-    {
-     "title": "إسلامي 5",
-     "thumb": "https://picsum.photos/seed/roofa-islamic-5/540/960",
-     "url": "https://picsum.photos/seed/roofa-islamic-5/1080/1920"
-    },
-    {
-     "title": "إسلامي 6",
-     "thumb": "https://picsum.photos/seed/roofa-islamic-6/540/960",
-     "url": "https://picsum.photos/seed/roofa-islamic-6/1080/1920"
-    }
-   ]
+   "items": []
   },
   {
    "id": "anime",
    "name_ar": "أنمي",
    "name_en": "Anime",
-   "items": [
-    {
-     "title": "أنمي 1",
-     "thumb": "https://picsum.photos/seed/roofa-anime-1/540/960",
-     "url": "https://picsum.photos/seed/roofa-anime-1/1080/1920"
-    },
-    {
-     "title": "أنمي 2",
-     "thumb": "https://picsum.photos/seed/roofa-anime-2/540/960",
-     "url": "https://picsum.photos/seed/roofa-anime-2/1080/1920"
-    },
-    {
-     "title": "أنمي 3",
-     "thumb": "https://picsum.photos/seed/roofa-anime-3/540/960",
-     "url": "https://picsum.photos/seed/roofa-anime-3/1080/1920"
-    },
-    {
-     "title": "أنمي 4",
-     "thumb": "https://picsum.photos/seed/roofa-anime-4/540/960",
-     "url": "https://picsum.photos/seed/roofa-anime-4/1080/1920"
-    },
-    {
-     "title": "أنمي 5",
-     "thumb": "https://picsum.photos/seed/roofa-anime-5/540/960",
-     "url": "https://picsum.photos/seed/roofa-anime-5/1080/1920"
-    },
-    {
-     "title": "أنمي 6",
-     "thumb": "https://picsum.photos/seed/roofa-anime-6/540/960",
-     "url": "https://picsum.photos/seed/roofa-anime-6/1080/1920"
-    }
-   ]
+   "items": []
   },
   {
    "id": "cars",
    "name_ar": "سيارات",
    "name_en": "Cars",
-   "items": [
-    {
-     "title": "سيارات 1",
-     "thumb": "https://picsum.photos/seed/roofa-cars-1/540/960",
-     "url": "https://picsum.photos/seed/roofa-cars-1/1080/1920"
-    },
-    {
-     "title": "سيارات 2",
-     "thumb": "https://picsum.photos/seed/roofa-cars-2/540/960",
-     "url": "https://picsum.photos/seed/roofa-cars-2/1080/1920"
-    },
-    {
-     "title": "سيارات 3",
-     "thumb": "https://picsum.photos/seed/roofa-cars-3/540/960",
-     "url": "https://picsum.photos/seed/roofa-cars-3/1080/1920"
-    },
-    {
-     "title": "سيارات 4",
-     "thumb": "https://picsum.photos/seed/roofa-cars-4/540/960",
-     "url": "https://picsum.photos/seed/roofa-cars-4/1080/1920"
-    },
-    {
-     "title": "سيارات 5",
-     "thumb": "https://picsum.photos/seed/roofa-cars-5/540/960",
-     "url": "https://picsum.photos/seed/roofa-cars-5/1080/1920"
-    },
-    {
-     "title": "سيارات 6",
-     "thumb": "https://picsum.photos/seed/roofa-cars-6/540/960",
-     "url": "https://picsum.photos/seed/roofa-cars-6/1080/1920"
-    }
-   ]
+   "items": []
   },
   {
    "id": "abstract",
    "name_ar": "تجريدي",
    "name_en": "Abstract",
-   "items": [
-    {
-     "title": "تجريدي 1",
-     "thumb": "https://picsum.photos/seed/roofa-abstract-1/540/960",
-     "url": "https://picsum.photos/seed/roofa-abstract-1/1080/1920"
-    },
-    {
-     "title": "تجريدي 2",
-     "thumb": "https://picsum.photos/seed/roofa-abstract-2/540/960",
-     "url": "https://picsum.photos/seed/roofa-abstract-2/1080/1920"
-    },
-    {
-     "title": "تجريدي 3",
-     "thumb": "https://picsum.photos/seed/roofa-abstract-3/540/960",
-     "url": "https://picsum.photos/seed/roofa-abstract-3/1080/1920"
-    },
-    {
-     "title": "تجريدي 4",
-     "thumb": "https://picsum.photos/seed/roofa-abstract-4/540/960",
-     "url": "https://picsum.photos/seed/roofa-abstract-4/1080/1920"
-    },
-    {
-     "title": "تجريدي 5",
-     "thumb": "https://picsum.photos/seed/roofa-abstract-5/540/960",
-     "url": "https://picsum.photos/seed/roofa-abstract-5/1080/1920"
-    },
-    {
-     "title": "تجريدي 6",
-     "thumb": "https://picsum.photos/seed/roofa-abstract-6/540/960",
-     "url": "https://picsum.photos/seed/roofa-abstract-6/1080/1920"
-    }
-   ]
+   "items": []
   }
  ]
 }
