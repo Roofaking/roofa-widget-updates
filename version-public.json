@@ -1,10 +1,10 @@
 {
-  "versionCode": 156,
-  "versionName": "3.20.7",
-  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.20.7/roofawidget-3.20.7-v156.apk",
-  "sha256": "bd161106c4e10b0d9ecb3a5931803c8bfee3603e53c2a25389055245db690cd7",
-  "sizeBytes": 40077631,
+  "versionCode": 158,
+  "versionName": "3.21.0",
+  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.21.0/roofawidget-3.21.0-v158.apk",
+  "sha256": "76a2130e7edd9fe4dcfa69ef3e94bd5c71d8004c25dcc74d880ca4bb69b9e9ba",
+  "sizeBytes": 40426904,
   "minSdk": 26,
   "publishedAt": "2026-12-26",
-  "notes": "## الجديد في هذا الإصدار\n\n- إصلاح التحقق من التحديثات: أصبح يجلب أحدث إصدار دائمًا دون أن يتأثر بالذاكرة المؤقتة، فيصلك إشعار التحديث فور صدور نسخة جديدة.\n"
+  "notes": "## الجديد في هذا الإصدار\n\n- طريقة جديدة لإضافة الويدجت: اختر الحجم من قائمة الويدجت (4×1، 3×2، 4×2، 2×2، 3×3، 4×3، 2×3) ثم اختر التصميم الذي يعجبك.\n- تقوية حدّ بطاقة الصورة Roofa 33 ليظهر بوضوح على الصور الفاتحة.\n\nملحوظة مهمة: الويدجتات المضافة سابقًا على الشاشة الرئيسية تحتاج إلى إزالتها وإضافتها من جديد بالأحجام، وإعداداتك محفوظة.\n"
 }
