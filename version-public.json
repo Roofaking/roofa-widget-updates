@@ -1,10 +1,10 @@
 {
-  "versionCode": 129,
-  "versionName": "3.19.80",
-  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.19.80/roofawidget-3.19.80-v129.apk",
-  "sha256": "19cf0ec4d76815f37718e948f3c2c650276a958a137815210a25e689f7dec651",
-  "sizeBytes": 37221314,
+  "versionCode": 138,
+  "versionName": "3.19.89",
+  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.19.89/roofawidget-3.19.89-v138.apk",
+  "sha256": "277f1170d0d7509531cf995bc076f0eb54c5efa037882ea11dbc73de6216a650",
+  "sizeBytes": 37385526,
   "minSdk": 26,
   "publishedAt": "2026-12-25",
-  "notes": "واجهة Liquid Glass جديدة بالكامل مع حركة فتح احترافية، وإصلاح عدّ الثواني، وألوان ديناميكية شاملة في Roofa 4."
+  "notes": "## الجديد في هذا الإصدار\n\n- خط «لاما سانس» أصبح خط واجهة التطبيق بالكامل.\n- إصلاح إغلاق التطبيق عند فتح إعدادات أي ويدجت.\n- شفافية Roofa 20 أصبحت منزلقًا بدل قائمة.\n- تعديل اليوم الهجري أصبح من إعدادات التطبيق فقط.\n- إضافة اختيار «فتح تطبيق» عند الضغط على الويدجت: اختر أي تطبيق من هاتفك ليفتح عند النقر، مثل الساعة أو التقويم.\n- خلفيات جديدة كثيرة أُضيفت إلى قسم الخلفيات.\n"
 }
