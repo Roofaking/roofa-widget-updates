@@ -4,19 +4,57 @@
    "id": "nature",
    "name_ar": "طبيعة",
    "name_en": "Nature",
-   "items": []
+   "items": [
+    {
+     "title": "طبيعة 1",
+     "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/1_thumb.jpg",
+     "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/1.jpg"
+    },
+    {
+     "title": "طبيعة 2",
+     "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/2_thumb.jpg",
+     "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/2.jpg"
+    },
+    {
+     "title": "طبيعة 3",
+     "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/3_thumb.jpg",
+     "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/3.jpg"
+    }
+   ]
   },
   {
    "id": "sea",
    "name_ar": "بحر",
    "name_en": "Sea",
-   "items": []
+   "items": [
+    {
+     "title": "بحر 1",
+     "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/1_thumb.jpg",
+     "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/1.jpg"
+    },
+    {
+     "title": "بحر 2",
+     "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/2_thumb.jpg",
+     "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/2.jpg"
+    }
+   ]
   },
   {
    "id": "mountains",
    "name_ar": "جبال",
    "name_en": "Mountains",
-   "items": []
+   "items": [
+    {
+     "title": "جبال 1",
+     "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/mountains/1_thumb.jpg",
+     "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/mountains/1.jpg"
+    },
+    {
+     "title": "جبال 2",
+     "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/mountains/2_thumb.jpg",
+     "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/mountains/2.jpg"
+    }
+   ]
   },
   {
    "id": "city",
@@ -46,7 +84,23 @@
    "id": "abstract",
    "name_ar": "تجريدي",
    "name_en": "Abstract",
-   "items": []
+   "items": [
+    {
+     "title": "تجريدي 1",
+     "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/1_thumb.jpg",
+     "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/1.jpg"
+    },
+    {
+     "title": "تجريدي 2",
+     "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/2_thumb.jpg",
+     "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/2.jpg"
+    },
+    {
+     "title": "تجريدي 3",
+     "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/3_thumb.jpg",
+     "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/3.jpg"
+    }
+   ]
   }
  ]
 }
