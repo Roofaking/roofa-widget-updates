@@ -479,6 +479,21 @@
           "title": "Tulips",
           "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/95_thumb.jpg",
           "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/95.jpg"
+        },
+        {
+          "title": "Dune",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/96_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/96.jpg"
+        },
+        {
+          "title": "Dune",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/97_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/97.jpg"
+        },
+        {
+          "title": "Palms",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/98_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/nature/98.jpg"
         }
       ]
     },
@@ -696,6 +711,11 @@
           "title": "Cliffs",
           "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/42_thumb.jpg",
           "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/42.jpg"
+        },
+        {
+          "title": "Coast",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/43_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/sea/43.jpg"
         }
       ]
     },
@@ -943,6 +963,16 @@
           "title": "Peak",
           "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/mountains/48_thumb.jpg",
           "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/mountains/48.jpg"
+        },
+        {
+          "title": "Road",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/mountains/49_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/mountains/49.jpg"
+        },
+        {
+          "title": "Lake",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/mountains/50_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/mountains/50.jpg"
         }
       ]
     },
@@ -1005,6 +1035,11 @@
           "title": "Building",
           "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/city/11_thumb.jpg",
           "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/city/11.jpg"
+        },
+        {
+          "title": "Building",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/city/12_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/city/12.jpg"
         }
       ]
     },
@@ -2313,6 +2348,21 @@
           "title": "Wave",
           "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/178_thumb.jpg",
           "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/178.jpg"
+        },
+        {
+          "title": "Space",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/179_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/179.jpg"
+        },
+        {
+          "title": "Stars",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/180_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/180.jpg"
+        },
+        {
+          "title": "Gradient",
+          "thumb": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/181_thumb.jpg",
+          "url": "https://roofaking.github.io/roofa-widget-updates/wallpapers/abstract/181.jpg"
         }
       ]
     }
