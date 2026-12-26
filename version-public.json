@@ -1,10 +1,10 @@
 {
-  "versionCode": 184,
-  "versionName": "3.21.26",
-  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.21.26/roofawidget-3.21.26-v184.apk",
-  "sha256": "85a9ca267e3075f9c09be3a3b24272ebc12d26c28907707bdf1d434c257eb94d",
-  "sizeBytes": 45552288,
+  "versionCode": 188,
+  "versionName": "3.21.30",
+  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.21.30/roofawidget-3.21.30-v188.apk",
+  "sha256": "887b04a681f9137bbf8ab5f3acecd9fa9a70ba169ff94f17cadd5486e33a92a3",
+  "sizeBytes": 45613728,
   "minSdk": 26,
-  "publishedAt": "2026-12-26T16:20:48Z",
-  "notes": "إصلاح مباريات الدوري المصري في Roofa 36: أصبح مصدر المواعيد مركز مباريات يلا كورة بعد توقف المصدر السابق، فتظهر المباريات القادمة بتواريخها الصحيحة. وإصلاح نص نافذة التحديث ليعرض الجديد في النسخة الحالية فقط."
+  "publishedAt": "2026-12-26T17:59:39Z",
+  "notes": "أُضيفت شعارات الفرق إلى مباريات الدوري المصري في Roofa 36، وأصبحت الويدجت متاحة بمقاسَي 2×2 و4×2، مع ضبط المسافات بين النصوص العلوية."
 }
