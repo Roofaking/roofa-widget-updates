@@ -1,10 +1,10 @@
 {
-  "versionCode": 183,
-  "versionName": "3.21.25",
-  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.21.25/roofawidget-3.21.25-v183.apk",
-  "sha256": "5da044c1b7ff5be2f6d5295db8748fe35e1186db713a763b3cc32a1bc8eeafd0",
-  "sizeBytes": 45548192,
+  "versionCode": 184,
+  "versionName": "3.21.26",
+  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.21.26/roofawidget-3.21.26-v184.apk",
+  "sha256": "85a9ca267e3075f9c09be3a3b24272ebc12d26c28907707bdf1d434c257eb94d",
+  "sizeBytes": 45552288,
   "minSdk": 26,
-  "publishedAt": "2026-12-26T16:11:12Z",
-  "notes": "إصلاح عرض الوقت المتبقي للصلاة القادمة في جميع الويدجتات، وضبط موضع أيقونة الرسائل وصف الأيام في Roofa 40."
+  "publishedAt": "2026-12-26T16:20:48Z",
+  "notes": "إصلاح مباريات الدوري المصري في Roofa 36: أصبح مصدر المواعيد مركز مباريات يلا كورة بعد توقف المصدر السابق، فتظهر المباريات القادمة بتواريخها الصحيحة. وإصلاح نص نافذة التحديث ليعرض الجديد في النسخة الحالية فقط."
 }
