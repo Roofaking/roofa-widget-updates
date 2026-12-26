@@ -1,10 +1,10 @@
 {
-  "versionCode": 161,
-  "versionName": "3.21.3",
-  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.21.3/roofawidget-3.21.3-v161.apk",
-  "sha256": "bc8c028cb8dc11d1df20c9551df3bbbbf95b80406831961779661a39976b6dba",
-  "sizeBytes": 40431000,
+  "versionCode": 168,
+  "versionName": "3.21.10",
+  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.21.10/roofawidget-3.21.10-v168.apk",
+  "sha256": "872c551be196052843719e3a264cc8733cee890b8f58a1be79205315736f042f",
+  "sizeBytes": 41479898,
   "minSdk": 26,
-  "publishedAt": "2026-12-26",
-  "notes": "## الجديد في هذا الإصدار\n\n- إصلاح توقّف التطبيق عند الضغط على «أضف إلى الشاشة» في إعدادات الويدجت.\n"
+  "publishedAt": "2026-12-26T06:30:35.579375Z",
+  "notes": "ما الجديد في هذا الإصدار:\n- تصميمان جديدان: Roofa 34 للطقس مع توقعات خمسة أيام، وRoofa 35 لعداد الخطوات اليومي مع هدف يومي قابل للتعديل.\n- خط التطبيق في Roofa 32 وRoofa 35.\n- اسم اليوم والشهر بالإنجليزية في Roofa 9، واسم الشهر بالإنجليزية في Roofa 23.\n- إصلاح حدّ Roofa 33 ليكون رفيعًا ويتلاشى من الطرفين.\n- إصلاح إعدادات التصاميم الجديدة وتحسينات على الحدود وأيقونات الطقس."
 }
