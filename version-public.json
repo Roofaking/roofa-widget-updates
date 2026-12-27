@@ -1,10 +1,10 @@
 {
-  "versionCode": 188,
-  "versionName": "3.21.30",
-  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.21.30/roofawidget-3.21.30-v188.apk",
-  "sha256": "887b04a681f9137bbf8ab5f3acecd9fa9a70ba169ff94f17cadd5486e33a92a3",
-  "sizeBytes": 45613728,
+  "versionCode": 205,
+  "versionName": "3.21.47",
+  "url": "https://github.com/Roofaking/roofa-widget-updates/releases/download/v3.21.47/roofawidget-3.21.47-v205.apk",
+  "sha256": "3c6d2edf1bec8e327f57edfa18b3cf60abda2c31df794f474ce7e00de6424e4b",
+  "sizeBytes": 47313914,
   "minSdk": 26,
-  "publishedAt": "2026-12-26T17:59:39Z",
-  "notes": "أُضيفت شعارات الفرق إلى مباريات الدوري المصري في Roofa 36، وأصبحت الويدجت متاحة بمقاسَي 2×2 و4×2، مع ضبط المسافات بين النصوص العلوية."
+  "publishedAt": "2026-12-27T08:50:13Z",
+  "notes": "## الجديد في 3.21.47\n\n- تصميم جديد Roofa 42: تقويم شهري مع عمود الوقت والتحية والاسم القابل للتعديل.\n- تصميم جديد Roofa 43: أربع تبويبات في ويدجت واحدة، التقويم والموسيقى ومواقيت الصلاة والطقس، مع التحكم في الموسيقى وإضاءة علوية متوهجة.\n- إصلاح عنوان مباريات الدوري المصري عند تغير اليوم.\n- إصلاح تباعد صف أيام الأسبوع في Roofa 40 مهما كانت درجة الحرارة."
 }
